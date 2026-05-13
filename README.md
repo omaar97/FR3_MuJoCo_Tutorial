@@ -1,6 +1,6 @@
 # Franka FR3 MuJoCo Control Tutorial
 
-This repository contains examples of controlling a Franka Emika FR3 robot in [MuJoCo](https://mujoco.org/) using Python. It covers Cartesian position control (IK), velocity control, and impedance (force) control.
+This repository contains examples of controlling a Franka Emika FR3 robot in [MuJoCo](https://mujoco.org/) using Python. It covers Cartesian position control, velocity control, and impedance (force) control.
 
 ## Installation
 
