@@ -6,5 +6,5 @@ This repository contains examples of controlling a Franka Emika FR3 robot in [Mu
 
 1. **Clone the repository with submodules:**
    ```bash
-   git clone --recursive [https://github.com/omaar97/FR3_MuJoCo_Tutorial.git](https://github.com/omaar97/FR3_MuJoCo_Tutorial.git)
+   git clone --recursive https://github.com/omaar97/FR3_MuJoCo_Tutorial.git
    cd FR3_MuJoCo_Tutorial
